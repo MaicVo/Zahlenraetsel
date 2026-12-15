@@ -1,45 +1,149 @@
-
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Blaues Zukunftsportal – Zahlenrätsel</title>
+
+    <style>
+        /* Allgemeine Seitengestaltung */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f7fb;
+            color: #222;
+        }
+
+        /* Einleitungsbereich mit Text und Bild */
+        .einleitung {
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            margin: 20px;
+        }
+
+        .einleitung-text {
+            flex: 1;
+        }
+
+        .einleitung-bild {
+            flex: 0 0 350px;
+        }
+
+        .einleitung-bild img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+
+        /* Überschriften */
+        h1 {
+            color: #164a8a;
+        }
+
+        h2 {
+            color: #2365a8;
+        }
+
+        /* Buttons */
+        button {
+            padding: 10px 16px;
+            background-color: #2365a8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #164a8a;
+        }
+
+        /* Eingabefeld */
+        input {
+            padding: 8px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        /* Trennlinien */
+        hr {
+            border: none;
+            border-top: 1px solid #ccc;
+            margin: 25px 0;
+        }
+
+        /* Darstellung auf Smartphones */
+        @media (max-width: 700px) {
+            .einleitung {
+                flex-direction: column;
+            }
+
+            .einleitung-bild {
+                flex: auto;
+                width: 100%;
+                max-width: 350px;
+            }
+
+            body {
+                margin: 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<h1>Blaues Zukunftsportal: Zahlenrätsel</h1>
+<div class="einleitung">
 
-<p>
-    Stelle dein Können unter Beweis und versuche, die zufällig
-    generierte Zahl zwischen 0 und 1000 zu erraten.
-</p>
+    <div class="einleitung-text">
 
-<p>
-    Dir stehen pro Runde maximal <b>5 Versuche</b> und
-    <b>3 Tipps</b> zur Verfügung.
-</p>
+        <h1>Blaues Zukunftsportal: Zahlenrätsel</h1>
 
-<p>
-    Beachte dabei folgende Regeln:
-</p>
+        <h2>Willkommen beim Zahlenrätsel!</h2>
 
-<ul>
-    <li>Zu Beginn einer neuen Runde solltest du dir zunächst einen Tipp holen.</li>
-    <li>Du musst mindestens zwei Rateversuche unternehmen, bevor du einen weiteren Tipp anfordern darfst.</li>
-    <li>Insgesamt kannst du dir bis zu drei Tipps pro Runde geben lassen.</li>
-    <li>Du kannst das Spiel jederzeit neu starten und eine neue Zufallszahl generieren.</li>
-</ul>
+        <p>
+            Stelle dein Können unter Beweis und versuche,
+            die zufällig generierte Zahl zwischen 0 und 1000 zu erraten.
+        </p>
 
-<p>
-    <b>Genug der langen Rede – Viel Erfolg beim Raten!</b>
-</p>
+        <p>
+            Dir stehen pro Runde maximal <b>5 Versuche</b> und
+            <b>3 Tipps</b> zur Verfügung.
+        </p>
+
+        <p>
+            Beachte dabei folgende Spielregeln:
+        </p>
+
+        <ul>
+            <li>Hole dir zu Beginn zunächst einen Tipp.</li>
+            <li>Vor einem weiteren Tipp musst du mindestens zwei Rateversuche unternehmen.</li>
+            <li>Insgesamt stehen dir drei Tipps pro Runde zur Verfügung.</li>
+            <li>Du kannst jederzeit eine neue Runde starten.</li>
+        </ul>
+
+        <p>
+            <b>Genug der langen Rede - Viel Erfolg beim Raten!</b>
+        </p>
+
+    </div>
+
+    <div class="einleitung-bild">
+        <img src="images/blaues%20Portal.jpeg" alt="Blaues Zukunftsportal">
+    </div>
+
+</div>
 
 <hr>
 
 <!-- Bereich: Tipps -->
 <h2>1. Tipp – Ich brauche einen Hinweis!</h2>
+
 <p>
     <button id="tipp" type="button">Gib mir bitte einen Tipp</button>
 </p>
@@ -104,3 +208,4 @@
 
 </body>
 </html>
+```
