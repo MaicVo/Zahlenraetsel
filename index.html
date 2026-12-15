@@ -1,38 +1,117 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Zahlenraten</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blaues Zukunftsportal – Zahlenrätsel</title>
 </head>
+
 <body>
-<p><label><b>Guess The Number</b><br>
-    <p><label>Errate die zufällige Zahl zwischen 0 und 1000. Du hast maximal 5 Versuche.<br>
-        Vor einem Versuch darfst du dir (nur) einen Tipp holen. So kannst du dir bis zu 3
-        Tipps geben lassen.<br>Jedoch musst du mindestens zwei mal versuchen, die gesuchte Zufallszahl zu erraten, bevor du um den nächsten Tipp bitten darfst.<br><br>Gib eine Zahl ein bestätige die Eingabe durch das Klicken auf den dazugehörigen
-        Button: </label> <input id="eingabe" type="number"/></p>
-    <p>
-        <button id="pruefenButton">Eingabe bestätigen und überprüfen</button>
-    </p>
-    <p><label>Anzahl der restlichen Versuche:</label>
-        <output id="restVersuche" type="string"/>
-    </p>
-        <p><label>Hier kommt das Ergebnis der Prüfung:</label>
-        <output id="result" type="string"/>
-    </p>
-    <p><label><br><b>Tipp - Ich hätte gerne einen Tipp</b><br>
-        <p>
-            <button id="tipp">Gib mir bitte einen Tipp</button>
-        </p>
-        <p><label>Hier ein Tipp:</label>
-            <output id="tippText" type="string"/>
-        </p>
-        <p><label>Anzahl der restlichen Tipps:</label>
-            <output id="tippNumber" type="string"/>
-            <br><br></p>
-        <p><label><br><b>Restart - Ich brauche einen neuen Versuch</b><br>
-            <p>
-                <button id="generiereNeu">Neustart - Generiere eine neue Zufallszahl</button>
-                <br><br></p>
-            <script src="app.js"></script>
+
+<h1>Blaues Zukunftsportal: Zahlenrätsel</h1>
+
+<h2>Willkommen beim Zahlenrätsel!</h2>
+
+<p>
+    Stelle dein Können unter Beweis und versuche, die zufällig
+    generierte Zahl zwischen 0 und 1000 zu erraten.
+</p>
+
+<p>
+    Dir stehen pro Runde maximal <b>5 Versuche</b> und
+    <b>3 Tipps</b> zur Verfügung.
+</p>
+
+<p>
+    Beachte dabei folgende Spielregeln:
+</p>
+
+<ul>
+    <li>Zu Beginn einer neuen Runde solltest du dir zunächst einen Tipp holen.</li>
+    <li>Du musst mindestens zwei Rateversuche unternehmen, bevor du einen weiteren Tipp anfordern darfst.</li>
+    <li>Insgesamt kannst du dir bis zu drei Tipps pro Runde geben lassen.</li>
+    <li>Du kannst das Spiel jederzeit neu starten und eine neue Zufallszahl generieren.</li>
+</ul>
+
+<p>
+    <b>Genug der langen Rede – lass uns spielen! Viel Erfolg beim Rätseln!</b>
+</p>
+
+<hr>
+
+<!-- Bereich: Tipps -->
+<h2>1. Tipp – Ich brauche einen Hinweis!</h2>
+
+<p>
+    Du kommst nicht weiter? Kein Problem!
+    Fordere einen Tipp an, der dir dabei hilft, die gesuchte Zahl zu finden.
+</p>
+
+<p>
+    <button id="tipp" type="button">Gib mir bitte einen Tipp</button>
+</p>
+
+<p>
+    <b>Dein aktueller Tipp:</b>
+    <output id="tippText"></output>
+</p>
+
+<p>
+    <b>Verbleibende Tipps:</b>
+    <output id="tippNumber"></output>
+</p>
+
+<hr>
+
+<!-- Bereich: Rateversuche -->
+<h2>2. Versuch – Ich errate die Zahl!</h2>
+
+<p>
+    Jetzt bist du an der Reihe!
+    Gib deine vermutete Zahl zwischen 0 und 1000 ein und
+    überprüfe, ob du richtig liegst.
+</p>
+
+<p>
+    <label for="eingabe">Deine vermutete Zahl:</label>
+    <input id="eingabe" type="number" min="0" max="1000" step="1">
+</p>
+
+<p>
+    <button id="pruefenButton" type="button">
+        Eingabe bestätigen und überprüfen
+    </button>
+</p>
+
+<p>
+    <b>Verbleibende Versuche:</b>
+    <output id="restVersuche"></output>
+</p>
+
+<p>
+    <b>Ergebnis deiner Prüfung:</b>
+    <output id="result"></output>
+</p>
+
+<hr>
+
+<!-- Bereich: Neustart -->
+<h2>3. Neustart – Eine neue Herausforderung!</h2>
+
+<p>
+    Du möchtest eine neue Runde starten?
+    Kein Problem! Mit einem Klick wird eine neue Zufallszahl
+    generiert und das Spiel beginnt von vorne.
+</p>
+
+<p>
+    <button id="generiereNeu" type="button">
+        Neustart – Neue Zufallszahl generieren
+    </button>
+</p>
+
+<script src="app.js"></script>
+
 </body>
 </html>
