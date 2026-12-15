@@ -49,13 +49,29 @@ pruefenButton.onclick = function (mouseEvent) {
             restVersuche.innerHTML = anzahlVersuche.toString();
 
             if (anzahlVersuche == 0) {
-                ausgabe.innerHTML = "Puh Lisa, gerade noch so! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das was du dir erhoffst: Als Nachkomme von Mutter, Vater und Oma verging einige Zeit bis das Erstgeborene das Licht der Welt erblickte. Sie freuten sich auf diesen Tag. Die Sonne strahlte und der Mond leuchtete. Ein Zeitpunkt im Frühling, ach wie es draußen blühte. Einige Weihnachtsfeste und Glühweine später fragte man sich: Wie sahen wohl die drei Monde zur ihrer Zeit aus?";
+                ausgabe.innerHTML = "Puh, Nachfolger von Lisbert Landström, gerade noch so! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das, was du dir erhoffst: Als der Frühlings-Mond langsam erwachte und die ersten Blumen ihre Köpfe der Sonne entgegenstreckten, erblickte sie das Licht der Welt. \n" +
+                    "Im Laufe der Zeit sollten drei weitere Sterne ihren Himmel erhellen:\n" +
+                    "Der erste erschien, als die Natur in voller Blüte stand, die Tage länger wurden und sich die ersten warmen Sonnenstrahlen ankündigten.\n" +
+                    "Der zweite begann zu schreien als die Tage noch kurz waren, die Nächte frostig und die Welt unter einer Decke aus winterlicher Kälte schlummerte.\n" +
+                    "Der dritte schließlich erblickte das Licht der Welt, wenn die Sonne hoch am Himmel steht, die Tage von Wärme erfüllt sind und reife Früchte an den Bäumen hängen.";
             } else if (anzahlVersuche == 1) {
-                ausgabe.innerHTML = "Sehr gut, Sherlock Lisa! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das was du dir erhoffst: Als Nachkomme von Mutter, Vater und Oma verging einige Zeit bis das Erstgeborene das Licht der Welt erblickte. Sie freuten sich auf diesen Tag. Die Sonne strahlte und der Mond leuchtete. Ein Zeitpunkt im Frühling, ach wie es draußen blühte. Einige Weihnachtsfeste und Glühweine später fragte man sich: Wie sahen wohl die drei Monde zur ihrer Zeit aus?";
+                ausgabe.innerHTML = "Sehr gut, Nachfolger von Lisbert Landström! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das, was du dir erhoffst: Als der Frühlings-Mond langsam erwachte und die ersten Blumen ihre Köpfe der Sonne entgegenstreckten, erblickte sie das Licht der Welt. \n" +
+                    "Im Laufe der Zeit sollten drei weitere Sterne ihren Himmel erhellen:\n" +
+                    "Der erste erschien, als die Natur in voller Blüte stand, die Tage länger wurden und sich die ersten warmen Sonnenstrahlen ankündigten.\n" +
+                    "Der zweite begann zu schreien als die Tage noch kurz waren, die Nächte frostig und die Welt unter einer Decke aus winterlicher Kälte schlummerte.\n" +
+                    "Der dritte schließlich erblickte das Licht der Welt, wenn die Sonne hoch am Himmel steht, die Tage von Wärme erfüllt sind und reife Früchte an den Bäumen hängen.";
             } else if (anzahlVersuche == 2) {
-                ausgabe.innerHTML = "Krass Lisa, ich glaub' mein Schwein pfeift! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das was du dir erhoffst: Als Nachkomme von Mutter, Vater und Oma verging einige Zeit bis das Erstgeborene das Licht der Welt erblickte. Sie freuten sich auf diesen Tag. Die Sonne strahlte und der Mond leuchtete. Ein Zeitpunkt im Frühling, ach wie es draußen blühte. Einige Weihnachtsfeste und Glühweine später fragte man sich: Wie sahen wohl die drei Monde zur ihrer Zeit aus?";
+                ausgabe.innerHTML = "Unglaublich, Nachfolger von Lisbert Landström! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das, was du dir erhoffst: Als der Frühlings-Mond langsam erwachte und die ersten Blumen ihre Köpfe der Sonne entgegenstreckten, erblickte sie das Licht der Welt. \n" +
+                    "Im Laufe der Zeit sollten drei weitere Sterne ihren Himmel erhellen:\n" +
+                    "Der erste erschien, als die Natur in voller Blüte stand, die Tage länger wurden und sich die ersten warmen Sonnenstrahlen ankündigten.\n" +
+                    "Der zweite begann zu schreien als die Tage noch kurz waren, die Nächte frostig und die Welt unter einer Decke aus winterlicher Kälte schlummerte.\n" +
+                    "Der dritte schließlich erblickte das Licht der Welt, wenn die Sonne hoch am Himmel steht, die Tage von Wärme erfüllt sind und reife Früchte an den Bäumen hängen.";
             } else {
-                ausgabe.innerHTML = "Volltreffer Lisa, geh Lotto spielen! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das was du dir erhoffst: Als Nachkomme von Mutter, Vater und Oma verging einige Zeit bis das Erstgeborene das Licht der Welt erblickte. Sie freuten sich auf diesen Tag. Die Sonne strahlte und der Mond leuchtete. Ein Zeitpunkt im Frühling, ach wie es draußen blühte. Einige Weihnachtsfeste und Glühweine später fragte man sich: Wie sahen wohl die drei Monde zur ihrer Zeit aus?";
+                ausgabe.innerHTML = "Volltreffer, Nachfolger von Lisbert Landström! Wage dich evetuell am Glücksspiel! Die gesuchte Zahl ist in der Tat " + ausgedachteZahl + "! Als Belohnung erhälst einen Hinweis auf das was du dir erhoffst: Als der Frühlings-Mond langsam erwachte und die ersten Blumen ihre Köpfe der Sonne entgegenstreckten, erblickte sie das Licht der Welt. \n" +
+                    "Im Laufe der Zeit sollten drei weitere Sterne ihren Himmel erhellen:\n" +
+                    "Der erste erschien, als die Natur in voller Blüte stand, die Tage länger wurden und sich die ersten warmen Sonnenstrahlen ankündigten.\n" +
+                    "Der zweite begann zu schreien als die Tage noch kurz waren, die Nächte frostig und die Welt unter einer Decke aus winterlicher Kälte schlummerte.\n" +
+                    "Der dritte schließlich erblickte das Licht der Welt, wenn die Sonne hoch am Himmel steht, die Tage von Wärme erfüllt sind und reife Früchte an den Bäumen hängen.";
             }
         }
         if (ausgedachteZahl < eingabe.valueAsNumber) {
